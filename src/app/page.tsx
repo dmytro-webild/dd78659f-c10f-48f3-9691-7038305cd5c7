@@ -50,7 +50,7 @@ export default function LandingPage() {
           tag="Premium Asian Cuisine"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/sushi_23-2148142537.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/sushi_23-2148142537.jpg?_wi=1"
           imageAlt="Fresh sushi platter"
           imagePosition="right"
           mediaAnimation="slide-up"
@@ -74,13 +74,13 @@ export default function LandingPage() {
           animationType="slide-up"
           metrics={[
             {
-              id: "rating",              value: "4.7★",              title: "Google Rating",              description: "Rated by 66+ verified customers",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-thanksgiving-meal-concept_23-2148629587.jpg",              imageAlt: "Cozy restaurant interior"
+              id: "rating",              value: "4.7★",              title: "Google Rating",              description: "Rated by 66+ verified customers",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-thanksgiving-meal-concept_23-2148629587.jpg?_wi=1",              imageAlt: "Cozy restaurant interior"
             },
             {
               id: "ingredients",              value: "100%",              title: "Fresh Ingredients",              description: "Daily sourced premium quality",              imageSrc: "http://img.b2bpic.net/free-photo/lifestyle-people-learning-make-sushi_23-2149865319.jpg",              imageAlt: "Professional chef preparing sushi"
             },
             {
-              id: "service",              value: "24/7",              title: "Exceptional Service",              description: "Friendly staff, cozy atmosphere",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-thanksgiving-meal-concept_23-2148629587.jpg",              imageAlt: "Restaurant dining experience"
+              id: "service",              value: "24/7",              title: "Exceptional Service",              description: "Friendly staff, cozy atmosphere",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-thanksgiving-meal-concept_23-2148629587.jpg?_wi=2",              imageAlt: "Restaurant dining experience"
             }
           ]}
         />
@@ -99,13 +99,13 @@ export default function LandingPage() {
           gridVariant="uniform-all-items-equal"
           products={[
             {
-              id: "sushi-roll",              name: "Premium Sushi Platters",              price: "E£150-250",              variant: "Mixed Assortment • Fresh Daily",              imageSrc: "http://img.b2bpic.net/free-photo/sushi_23-2148142537.jpg",              imageAlt: "Sushi platter"
+              id: "sushi-roll",              name: "Premium Sushi Platters",              price: "E£150-250",              variant: "Mixed Assortment • Fresh Daily",              imageSrc: "http://img.b2bpic.net/free-photo/sushi_23-2148142537.jpg?_wi=2",              imageAlt: "Sushi platter"
             },
             {
-              id: "noodles",              name: "Asian Noodle Dishes",              price: "E£80-120",              variant: "Stir-fried • Made to Order",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-crab-salad-with-vegetables-wasabi-plate-soy-sauce-black_141793-11099.jpg",              imageAlt: "Asian noodles"
+              id: "noodles",              name: "Asian Noodle Dishes",              price: "E£80-120",              variant: "Stir-fried • Made to Order",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-crab-salad-with-vegetables-wasabi-plate-soy-sauce-black_141793-11099.jpg?_wi=1",              imageAlt: "Asian noodles"
             },
             {
-              id: "chicken",              name: "Sweet & Sour Chicken",              price: "E£100-140",              variant: "Crispy • Authentic Recipe",              imageSrc: "http://img.b2bpic.net/free-photo/delicious-veggie-dishes-still-life_23-2151160896.jpg",              imageAlt: "Sweet and sour chicken"
+              id: "chicken",              name: "Sweet & Sour Chicken",              price: "E£100-140",              variant: "Crispy • Authentic Recipe",              imageSrc: "http://img.b2bpic.net/free-photo/delicious-veggie-dishes-still-life_23-2151160896.jpg?_wi=1",              imageAlt: "Sweet and sour chicken"
             }
           ]}
           buttons={[
@@ -121,7 +121,7 @@ export default function LandingPage() {
           tag="About Us"
           tagIcon={Heart}
           tagAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/beautiful-thanksgiving-meal-concept_23-2148629587.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/beautiful-thanksgiving-meal-concept_23-2148629587.jpg?_wi=3"
           imageAlt="Cozy TOKI restaurant interior"
           useInvertedBackground={false}
           buttons={[
@@ -146,15 +146,15 @@ export default function LandingPage() {
               buttonHref: "tel:+201222298308"
             },
             {
-              title: "Kerbside Pickup",              description: "Order ahead and collect your food at your convenience without leaving your car.",              imageSrc: "http://img.b2bpic.net/free-photo/sushi_23-2148142537.jpg",              imageAlt: "Pickup service",              buttonIcon: Package,
+              title: "Kerbside Pickup",              description: "Order ahead and collect your food at your convenience without leaving your car.",              imageSrc: "http://img.b2bpic.net/free-photo/sushi_23-2148142537.jpg?_wi=3",              imageAlt: "Pickup service",              buttonIcon: Package,
               buttonHref: "tel:+201222298308"
             },
             {
-              title: "No-Contact Delivery",              description: "Fresh food delivered safely to your door. Order online and enjoy at home.",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-crab-salad-with-vegetables-wasabi-plate-soy-sauce-black_141793-11099.jpg",              imageAlt: "Delivery service",              buttonIcon: Truck,
+              title: "No-Contact Delivery",              description: "Fresh food delivered safely to your door. Order online and enjoy at home.",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-crab-salad-with-vegetables-wasabi-plate-soy-sauce-black_141793-11099.jpg?_wi=2",              imageAlt: "Delivery service",              buttonIcon: Truck,
               buttonHref: "tel:+201222298308"
             },
             {
-              title: "Online Ordering",              description: "Browse our menu, customize your order, and pay securely online.",              imageSrc: "http://img.b2bpic.net/free-photo/delicious-veggie-dishes-still-life_23-2151160896.jpg",              imageAlt: "Online ordering",              buttonIcon: ShoppingCart,
+              title: "Online Ordering",              description: "Browse our menu, customize your order, and pay securely online.",              imageSrc: "http://img.b2bpic.net/free-photo/delicious-veggie-dishes-still-life_23-2151160896.jpg?_wi=2",              imageAlt: "Online ordering",              buttonIcon: ShoppingCart,
               buttonHref: "tel:+201222298308"
             }
           ]}
